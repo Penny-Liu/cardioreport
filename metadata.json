@@ -1,0 +1,5 @@
+{
+  "name": "CardioReport Pro",
+  "description": "A professional Coronary CT Angiography (CCTA) reporting tool with automatic CAD-RADS 2.0 calculation, interactive anatomical visualization, and bilingual report generation.",
+  "requestFramePermissions": []
+}
